@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Comida Caseira</title>
+    <style>
+        /* Reset básico e fontes */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            /* Fundo baseado na 1ª foto */
+            background-image: url('background.png'); 
+            background-size: cover;
+            background-position: top center;
+            background-attachment: fixed;
+            background-color: #2b1108; /* Cor de segurança caso a imagem demore a carregar */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Container Principal */
+        .container {
+            width: 100%;
+            max-width: 600px; /* Largura otimizada para mobile e web */
+            text-align: center;
+            padding-bottom: 50px;
+        }
+
+        /* Espaçamento para o topo com as chamas */
+        .header-spacer {
+            height: 150px; /* Ajuste conforme a altura das chamas na sua imagem */
+        }
+
+        /* Sessão do Cardápio */
+        .menu-section {
+            width: 100%;
+            padding: 20px;
+        }
+
+        .menu-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 15px; /* Pouca margem entre as fotos complementares */
+            border-radius: 15px; /* Leve arredondamento para um ar moderno */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        /* Botão WhatsApp */
+        .cta-container {
+            margin-top: 30px;
+            margin-bottom: 40px;
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #028a3c; /* Cor oficial WhatsApp */
+            color: white;
+            text-decoration: none;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #128c7e;
+            transform: scale(1.05);
+        }
+
+        /* Footer margin */
+        .footer-margin {
+            height: 60px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 480px) {
+            .header-spacer { height: 100px; }
+            .btn-whatsapp { width: 80%; padding: 12px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Espaço para destacar as chamas do topo da Imagem 1 -->
+        <div class="header-spacer"></div>
+
+        <!-- Sessão do Cardápio -->
+        <div class="menu-section">
+            <!-- 2ª Foto (A principal com o texto "Fome Bateu?") -->
+            <img src="menu2.png" alt="Menu Principal" class="menu-image">
+
+            <!-- Fotos Complementares (Substitua pelos nomes dos seus arquivos) -->
+            <img src="hamb.png" alt="Lanches 1" class="menu-image">
+            <img src="fries.png" alt="Lanches 2" class="menu-image">
+            <img src="juicy2.png" alt="Lanches 3" class="menu-image">
+        </div>
+
+        <!-- Sessão do Botão -->
+        <div class="cta-container">
+            <a href="https://wa.me/554796803014" class="btn-whatsapp" target="_blank">
+                Clique e faça seu pedido!
+            </a>
+        </div>
+
+        <!-- Margem final -->
+        <div class="footer-margin"></div>
+    </div>
+
+</body>
+</html>
